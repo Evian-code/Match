@@ -1,0 +1,68 @@
+alpha: 0.01
+budgets:
+- 16
+- 496
+- 1
+dataset_policy:
+- - Arena
+  - neutral
+- - Arena
+  - bt_fill
+- - Badminton
+  - neutral
+- - Badminton
+  - bt_fill
+- - TableTennis
+  - neutral
+- - TableTennis
+  - bt_fill
+dependencies:
+  networkx: '3.5'
+  numpy: 2.2.6
+  pandas: 2.2.3
+  scipy: 1.15.3
+experiment: 3
+hashes:
+  Code\01_DataAndCore\design.py: 54ee7b13e322c020fb36d55ca996a03756fe54bd184b8f5b89e4fb43a5ec3681
+  Code\01_DataAndCore\diagnostics.py: 9e1573fec1f7e7d9bb90dd246f0436f144ae1473f9f4e306398680d6297783e6
+  Code\01_DataAndCore\frozen_erg.py: b0984f76b12fa88052c6fc4f57a81a9f012015271b15b135786b9ff1258d0fbd
+  Code\01_DataAndCore\ice.py: a21acb5921a1aa8b2606194b5da871d7363e4edf926d888cfa08f586514742dd
+  Code\01_DataAndCore\keener.py: 231442a36be538d14095ae98c2ba971df8b123c027c41a4aa8cb9a0624eee578
+  Code\01_DataAndCore\matrices.py: 775136879854bdebb58c7102ff74a0049ac92ef5ec9c0eec7ccc032202cbb252
+  Code\01_DataAndCore\outcomes.py: a9883f55ffe813994e15f3cc9e5c1a0eb73a9a4e0ef81f0d964d6af5a26bb90f
+  Code\01_DataAndCore\pipeline.py: 8304be46781b6a167caf635b695a3be251422b8e4e05f04179852469c3559945
+  Code\01_DataAndCore\rankers.py: b32e3ace7141da61d93a02d7e4f9a14755be2e88f3fc1bedfcd92fe1562db246
+  Code\01_DataAndCore\scheduling.py: ca660d1b76ffb5beb8cf2f13701472a920af3404db64b82ef6e578f7eeea7490
+  Code\01_DataAndCore\soft_matching.py: 342375501cd9b1fa3c7dc9a8d1fe4b9647b0dcb14de53fafb306b0807086cf5c
+  Data\WinMatrix\Winning_Matrix_process\Arena\31_win_matrix.csv: 27c8d1e3aa9f10f464def4fb8f5f88719ea9be748b57699f14dd79efc7068224
+  Data\WinMatrix\Winning_Matrix_process\Arena\31_win_ratio_matrix.csv: 82c0f93b9ed1cac4bdbdf5bbf055754a1ce97be5f2c44f28ec338b0ae4387214
+  Data\WinMatrix\Winning_Matrix_process\Badminton\31_win_matrix.csv: ee7e7dbab0f5b198c8ed78cf79ae5ba5be9f4cccba855a36362634c78ab4ca15
+  Data\WinMatrix\Winning_Matrix_process\Badminton\31_win_ratio_matrix.csv: 5b3b70b95a49add498291ed669e55ca0a009cc5cc8195edd83c158c0c669c501
+  Data\WinMatrix\Winning_Matrix_process\Codeforces\31_win_matrix.csv: e342c46da7941ee711136834bdd286583f0d547961ed4050efedfe1223f8752e
+  Data\WinMatrix\Winning_Matrix_process\Codeforces\31_win_ratio_matrix.csv: e9d993c5eedd0b0da178461fb55f218743290f82fab6ebe35b351d481af715b5
+  Data\WinMatrix\Winning_Matrix_process\Football\31_win_matrix.csv: 1d8eee67a6a6ac3ad30b9e3de7d5155f235863686d9ca0898047a8122628ca26
+  Data\WinMatrix\Winning_Matrix_process\Football\31_win_ratio_matrix.csv: 948c84240f28b9478eb717fb5de2c0ee8e8db5a2c4f10f4d97ef7a781b2f7e70
+  Data\WinMatrix\Winning_Matrix_process\Go\31_win_matrix_1980_2020.csv: 68cdb1365dde71f7b15c82b7c62fd81c5161dfd5d75834ef949af1725bc4f79d
+  Data\WinMatrix\Winning_Matrix_process\Go\31_win_ratio_matrix_1980_2020.csv: 562e3adfdbf48725752e50fb6b21c723deae08d54b7842318da3a71ead390912
+  Data\WinMatrix\Winning_Matrix_process\Lichess\31_win_matrix.csv: 7632df5f9cfedfa8a726079e94bd05cf21c3a452f7d0bf9d4faea38f29c3811f
+  Data\WinMatrix\Winning_Matrix_process\Lichess\31_win_ratio_matrix.csv: ad8c2b1eb2c09b8a8fde8cb0f49c0b594e8b1e61ab181b02b7e68ab1d0c32f79
+  Data\WinMatrix\Winning_Matrix_process\StarCraft\31_win_matrix.csv: 0707c442c47200aa5ddb56eecc66cb30e863c644b51aa9d16fbba03eb402d628
+  Data\WinMatrix\Winning_Matrix_process\StarCraft\31_win_ratio_matrix.csv: 5b06670da43763400fe34759707fd03623e49efe8f76e7a24b63f073f9c2a190
+  Data\WinMatrix\Winning_Matrix_process\TableTennis\31_win_matrix.csv: ff6aad07397468e93e402971f968080f1bf7dd7639a226b322d19271a023f93c
+  Data\WinMatrix\Winning_Matrix_process\TableTennis\31_win_ratio_matrix.csv: d70033255380c265a1a21e61b8b6d6cbb72bf13ff34f0750424877f2969e5d89
+  Data\WinMatrix\Winning_Matrix_process\Tennis\31_win_matrix.csv: 3622d19f2734b2000b80d4f4229a0e288ccf86f42de4dfaefc27b66235bf1a7b
+  Data\WinMatrix\Winning_Matrix_process\Tennis\31_win_ratio_matrix.csv: a4713a73682ce2fdfaba662dfcb6e96ec460f872d9c909f561af7e9269db810e
+  Data\historical_schedule_prefixes.npz: 4f24600622e9f4110dc25c7ba0997c513d3477a4b63ffd870b1776b96a235009
+methods:
+- RR
+- RES
+- ERG
+- AG
+n_seeds: 200
+q: 2
+ranking_epsilon: 0.01
+seed_start: 789
+strict_rounds: 31
+suffix_policy: unchanged proposals then certified rollback; same for every optimized
+  method
+variants: null

@@ -1,0 +1,13 @@
+{
+  "start": 16,
+  "end": 496,
+  "integration": "normalized trapezoid on 16-game checkpoints plus exact endpoints",
+  "grid": "round",
+  "p_values": "two-sided paired t-test; Holm within subset, policy and dataset across baselines, separately per requested interval; not corrected across subsequently inspected intervals",
+  "missing": "no zero imputation; complete-case per statistic; counts in tables",
+  "partial_rounds": "deterministic stored edge order, not actual match chronology",
+  "topology_trace": "undefined for disconnected graphs, mean only connected seeds",
+  "main_topology_figure": "all 31 complete-round checkpoints, independent of analysis interval",
+  "core_ablation_common_seeds": 200,
+  "plot_font": "Times New Roman"
+}

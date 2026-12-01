@@ -1,0 +1,85 @@
+{
+  "seeds": 1000,
+  "undefined_spearman": 0,
+  "finite_spearman": 17316000,
+  "shape": [
+    1000,
+    4,
+    9,
+    481
+  ],
+  "raw_axes": [
+    "seed",
+    "method",
+    "dataset_policy",
+    "budget"
+  ],
+  "dataset_policy": [
+    [
+      "Arena",
+      "neutral"
+    ],
+    [
+      "Badminton",
+      "neutral"
+    ],
+    [
+      "Codeforces",
+      "neutral"
+    ],
+    [
+      "Football",
+      "neutral"
+    ],
+    [
+      "Go",
+      "neutral"
+    ],
+    [
+      "Lichess",
+      "neutral"
+    ],
+    [
+      "StarCraft",
+      "neutral"
+    ],
+    [
+      "TableTennis",
+      "neutral"
+    ],
+    [
+      "Tennis",
+      "neutral"
+    ]
+  ],
+  "budgets": [
+    16,
+    496,
+    1
+  ],
+  "topology_metrics": [
+    "lambda2",
+    "lambda3",
+    "lambda4",
+    "trace_pinv",
+    "four_cycles",
+    "components"
+  ],
+  "repair_axes": [
+    "rolled_back_rounds",
+    "failed_round"
+  ],
+  "repairs_by_method": {
+    "RR": 0,
+    "RES": 0,
+    "ERG": 946,
+    "AG": 1000
+  },
+  "earliest_changed_round": {
+    "RR": null,
+    "RES": null,
+    "ERG": 19,
+    "AG": 25
+  },
+  "final_rank_equality_checked_per_seed": true
+}

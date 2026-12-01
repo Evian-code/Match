@@ -1,0 +1,6 @@
+method,Edge scoring,Matching,AUSC
+Hard spectral AG,Fiedler subspace,Frozen,0.4870979004510728
+Frozen AG,Soft spectral,Frozen,0.48778840173666943
+ERG,Kirchhoff reduction,Frozen,0.4854909706478699
+ERG + Ice,Kirchhoff reduction,Rolling,0.4860095324899878
+AG,Soft spectral,Rolling,0.49008478542740463
